@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-- Experienced and performance-driven **Senior Fullstack Developer with 9 years of expertise** in building
+- Experienced and performance-driven **Senior Fullstack Developer with 10 years of expertise** in building
 scalable web applications and APIs.
 - 💻 Adept in **React.js, .NET Core, Node.js, Rust and cloud technologies**.
 - 🧠 Passionate about **System Design, Microservices Architecture & Scalable Systems**.
